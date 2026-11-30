@@ -1,6 +1,7 @@
 h1:
   roster:
-  - entry: 8838700
+  - &id002
+    entry: 8838700
     team: DeeKay
     manager: Dee Kay
   - entry: 2621209
@@ -66,5 +67,9 @@ h1:
     eliminated:
     - *id001
     remaining: 9
+  - gameweek: 12
+    eliminated:
+    - *id002
+    remaining: 8
   winner: null
 h2: {}
