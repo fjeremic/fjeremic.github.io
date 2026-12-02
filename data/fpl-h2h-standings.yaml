@@ -127,6 +127,15 @@ q2:
     points: 6
     fplPoints: 108
   - rank: 3
+    teamId: 3152948
+    team: FK Vikdam
+    manager: Juka Alimanovic
+    wins: 2
+    draws: 0
+    losses: 0
+    points: 6
+    fplPoints: 94
+  - rank: 4
     teamId: 5265020
     team: Rolo FC
     manager: Branko Oluic
@@ -135,15 +144,6 @@ q2:
     losses: 0
     points: 6
     fplPoints: 87
-  - rank: 4
-    teamId: 3152948
-    team: FK Vikdam
-    manager: Juka Alimanovic
-    wins: 2
-    draws: 0
-    losses: 0
-    points: 6
-    fplPoints: 86
   - rank: 5
     teamId: 2122818
     team: "Ballon d\u2019Orgu"
@@ -170,7 +170,7 @@ q2:
     draws: 0
     losses: 1
     points: 3
-    fplPoints: 77
+    fplPoints: 85
   - rank: 8
     teamId: 75617
     team: P A R T I Z A N
@@ -199,15 +199,6 @@ q2:
     points: 0
     fplPoints: 74
   - rank: 11
-    teamId: 102814
-    team: DeeKay
-    manager: Dee Kay
-    wins: 0
-    draws: 0
-    losses: 2
-    points: 0
-    fplPoints: 63
-  - rank: 12
     teamId: 2368852
     team: Antifa FC
     manager: Joe Costa
@@ -215,7 +206,16 @@ q2:
     draws: 0
     losses: 2
     points: 0
-    fplPoints: 63
+    fplPoints: 59
+  - rank: 12
+    teamId: 102814
+    team: DeeKay
+    manager: Dee Kay
+    wins: 0
+    draws: 0
+    losses: 2
+    points: 0
+    fplPoints: 51
 q3:
   - rank: 1
     teamId: 130400
