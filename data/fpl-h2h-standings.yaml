@@ -116,7 +116,7 @@ q2:
     draws: 0
     losses: 0
     points: 6
-    fplPoints: 113
+    fplPoints: 164
   - rank: 2
     teamId: 2621209
     team: WinninThePoo
@@ -125,26 +125,8 @@ q2:
     draws: 0
     losses: 0
     points: 6
-    fplPoints: 108
+    fplPoints: 150
   - rank: 3
-    teamId: 3152948
-    team: FK Vikdam
-    manager: Juka Alimanovic
-    wins: 2
-    draws: 0
-    losses: 0
-    points: 6
-    fplPoints: 94
-  - rank: 4
-    teamId: 5265020
-    team: Rolo FC
-    manager: Branko Oluic
-    wins: 2
-    draws: 0
-    losses: 0
-    points: 6
-    fplPoints: 87
-  - rank: 5
     teamId: 2122818
     team: "Ballon d\u2019Orgu"
     manager: Ilija Milisic
@@ -152,7 +134,25 @@ q2:
     draws: 0
     losses: 0
     points: 6
-    fplPoints: 85
+    fplPoints: 139
+  - rank: 4
+    teamId: 3152948
+    team: FK Vikdam
+    manager: Juka Alimanovic
+    wins: 2
+    draws: 0
+    losses: 0
+    points: 6
+    fplPoints: 123
+  - rank: 5
+    teamId: 5265020
+    team: Rolo FC
+    manager: Branko Oluic
+    wins: 2
+    draws: 0
+    losses: 0
+    points: 6
+    fplPoints: 122
   - rank: 6
     teamId: 130400
     team: JFC
@@ -161,7 +161,7 @@ q2:
     draws: 0
     losses: 1
     points: 3
-    fplPoints: 95
+    fplPoints: 143
   - rank: 7
     teamId: 101441
     team: FK Panic
@@ -170,7 +170,7 @@ q2:
     draws: 0
     losses: 1
     points: 3
-    fplPoints: 85
+    fplPoints: 131
   - rank: 8
     teamId: 75617
     team: P A R T I Z A N
@@ -179,7 +179,7 @@ q2:
     draws: 0
     losses: 2
     points: 0
-    fplPoints: 88
+    fplPoints: 130
   - rank: 9
     teamId: null
     team: AVERAGE
@@ -188,7 +188,7 @@ q2:
     draws: 0
     losses: 2
     points: 0
-    fplPoints: 81
+    fplPoints: 119
   - rank: 10
     teamId: 1116386
     team: YNWA
@@ -197,7 +197,7 @@ q2:
     draws: 0
     losses: 2
     points: 0
-    fplPoints: 74
+    fplPoints: 117
   - rank: 11
     teamId: 2368852
     team: Antifa FC
@@ -206,7 +206,7 @@ q2:
     draws: 0
     losses: 2
     points: 0
-    fplPoints: 59
+    fplPoints: 102
   - rank: 12
     teamId: 102814
     team: DeeKay
@@ -215,7 +215,7 @@ q2:
     draws: 0
     losses: 2
     points: 0
-    fplPoints: 51
+    fplPoints: 93
 q3:
   - rank: 1
     teamId: 130400
