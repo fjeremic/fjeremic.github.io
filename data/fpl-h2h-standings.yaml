@@ -116,7 +116,7 @@ q2:
     draws: 0
     losses: 0
     points: 6
-    fplPoints: 164
+    fplPoints: 167
   - rank: 2
     teamId: 2621209
     team: WinninThePoo
@@ -125,7 +125,7 @@ q2:
     draws: 0
     losses: 0
     points: 6
-    fplPoints: 150
+    fplPoints: 152
   - rank: 3
     teamId: 2122818
     team: "Ballon d\u2019Orgu"
@@ -134,7 +134,7 @@ q2:
     draws: 0
     losses: 0
     points: 6
-    fplPoints: 139
+    fplPoints: 142
   - rank: 4
     teamId: 3152948
     team: FK Vikdam
@@ -143,7 +143,7 @@ q2:
     draws: 0
     losses: 0
     points: 6
-    fplPoints: 123
+    fplPoints: 132
   - rank: 5
     teamId: 5265020
     team: Rolo FC
@@ -152,7 +152,7 @@ q2:
     draws: 0
     losses: 0
     points: 6
-    fplPoints: 122
+    fplPoints: 124
   - rank: 6
     teamId: 130400
     team: JFC
@@ -161,7 +161,7 @@ q2:
     draws: 0
     losses: 1
     points: 3
-    fplPoints: 143
+    fplPoints: 146
   - rank: 7
     teamId: 101441
     team: FK Panic
@@ -170,7 +170,7 @@ q2:
     draws: 0
     losses: 1
     points: 3
-    fplPoints: 131
+    fplPoints: 136
   - rank: 8
     teamId: 75617
     team: P A R T I Z A N
@@ -179,17 +179,8 @@ q2:
     draws: 0
     losses: 2
     points: 0
-    fplPoints: 130
+    fplPoints: 133
   - rank: 9
-    teamId: null
-    team: AVERAGE
-    manager: AVERAGE
-    wins: 0
-    draws: 0
-    losses: 2
-    points: 0
-    fplPoints: 119
-  - rank: 10
     teamId: 1116386
     team: YNWA
     manager: Uros Nikolic
@@ -197,7 +188,16 @@ q2:
     draws: 0
     losses: 2
     points: 0
-    fplPoints: 117
+    fplPoints: 124
+  - rank: 10
+    teamId: null
+    team: AVERAGE
+    manager: AVERAGE
+    wins: 0
+    draws: 0
+    losses: 2
+    points: 0
+    fplPoints: 120
   - rank: 11
     teamId: 2368852
     team: Antifa FC
@@ -215,7 +215,7 @@ q2:
     draws: 0
     losses: 2
     points: 0
-    fplPoints: 93
+    fplPoints: 92
 q3:
   - rank: 1
     teamId: 130400
