@@ -23,7 +23,8 @@ h1:
   - entry: 75617
     team: P A R T I Z A N
     manager: Bojan Samardzija
-  - entry: 5265020
+  - &id003
+    entry: 5265020
     team: Rolo FC
     manager: Branko Oluic
   - entry: 3152948
@@ -71,5 +72,9 @@ h1:
     eliminated:
     - *id002
     remaining: 8
+  - gameweek: 13
+    eliminated:
+    - *id003
+    remaining: 7
   winner: null
 h2: {}
