@@ -109,24 +109,6 @@ q1:
     fplPoints: 550
 q2:
   - rank: 1
-    teamId: 2980818
-    team: BMA
-    manager: Danijel Avlijas
-    wins: 3
-    draws: 0
-    losses: 0
-    points: 9
-    fplPoints: 167
-  - rank: 2
-    teamId: 2122818
-    team: "Ballon d\u2019Orgu"
-    manager: Ilija Milisic
-    wins: 3
-    draws: 0
-    losses: 0
-    points: 9
-    fplPoints: 143
-  - rank: 3
     teamId: 3152948
     team: FK Vikdam
     manager: Juka Alimanovic
@@ -134,17 +116,26 @@ q2:
     draws: 0
     losses: 0
     points: 9
-    fplPoints: 133
-  - rank: 4
-    teamId: 2621209
-    team: WinninThePoo
-    manager: D Lukic
-    wins: 2
+    fplPoints: 206
+  - rank: 2
+    teamId: 2980818
+    team: BMA
+    manager: Danijel Avlijas
+    wins: 3
     draws: 0
-    losses: 1
-    points: 6
-    fplPoints: 155
-  - rank: 5
+    losses: 0
+    points: 9
+    fplPoints: 200
+  - rank: 3
+    teamId: 2122818
+    team: "Ballon d\u2019Orgu"
+    manager: Ilija Milisic
+    wins: 3
+    draws: 0
+    losses: 0
+    points: 9
+    fplPoints: 169
+  - rank: 4
     teamId: 130400
     team: JFC
     manager: Filip Jeremic
@@ -152,8 +143,8 @@ q2:
     draws: 0
     losses: 1
     points: 6
-    fplPoints: 147
-  - rank: 6
+    fplPoints: 209
+  - rank: 5
     teamId: 101441
     team: FK Panic
     manager: Stefan Panic
@@ -161,7 +152,16 @@ q2:
     draws: 0
     losses: 1
     points: 6
-    fplPoints: 136
+    fplPoints: 201
+  - rank: 6
+    teamId: 2621209
+    team: WinninThePoo
+    manager: D Lukic
+    wins: 2
+    draws: 0
+    losses: 1
+    points: 6
+    fplPoints: 183
   - rank: 7
     teamId: 5265020
     team: Rolo FC
@@ -170,7 +170,7 @@ q2:
     draws: 0
     losses: 1
     points: 6
-    fplPoints: 125
+    fplPoints: 173
   - rank: 8
     teamId: 75617
     team: P A R T I Z A N
@@ -179,7 +179,7 @@ q2:
     draws: 0
     losses: 2
     points: 3
-    fplPoints: 137
+    fplPoints: 189
   - rank: 9
     teamId: 1116386
     team: YNWA
@@ -188,7 +188,7 @@ q2:
     draws: 0
     losses: 3
     points: 0
-    fplPoints: 127
+    fplPoints: 165
   - rank: 10
     teamId: null
     team: AVERAGE
@@ -197,17 +197,8 @@ q2:
     draws: 0
     losses: 3
     points: 0
-    fplPoints: 124
+    fplPoints: 160
   - rank: 11
-    teamId: 2368852
-    team: Antifa FC
-    manager: Joe Costa
-    wins: 0
-    draws: 0
-    losses: 3
-    points: 0
-    fplPoints: 102
-  - rank: 12
     teamId: 102814
     team: DeeKay
     manager: Dee Kay
@@ -215,7 +206,16 @@ q2:
     draws: 0
     losses: 3
     points: 0
-    fplPoints: 92
+    fplPoints: 152
+  - rank: 12
+    teamId: 2368852
+    team: Antifa FC
+    manager: Joe Costa
+    wins: 0
+    draws: 0
+    losses: 3
+    points: 0
+    fplPoints: 131
 q3:
   - rank: 1
     teamId: 130400
