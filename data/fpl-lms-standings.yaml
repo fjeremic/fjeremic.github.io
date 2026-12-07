@@ -13,7 +13,8 @@ h1:
   - entry: 2980818
     team: BMA
     manager: Danijel Avlijas
-  - entry: 167189
+  - &id004
+    entry: 167189
     team: AJMO CA
     manager: todor beric
   - &id001
@@ -76,5 +77,9 @@ h1:
     eliminated:
     - *id003
     remaining: 7
+  - gameweek: 14
+    eliminated:
+    - *id004
+    remaining: 6
   winner: null
 h2: {}

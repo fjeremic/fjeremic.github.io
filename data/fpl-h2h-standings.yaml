@@ -112,110 +112,110 @@ q2:
     teamId: 3152948
     team: FK Vikdam
     manager: Juka Alimanovic
-    wins: 3
+    wins: 4
     draws: 0
     losses: 0
-    points: 9
-    fplPoints: 206
+    points: 12
+    fplPoints: 214
   - rank: 2
+    teamId: 130400
+    team: JFC
+    manager: Filip Jeremic
+    wins: 3
+    draws: 0
+    losses: 1
+    points: 9
+    fplPoints: 209
+  - rank: 3
     teamId: 2980818
     team: BMA
     manager: Danijel Avlijas
     wins: 3
     draws: 0
-    losses: 0
+    losses: 1
     points: 9
-    fplPoints: 200
-  - rank: 3
+    fplPoints: 205
+  - rank: 4
+    teamId: 101441
+    team: FK Panic
+    manager: Stefan Panic
+    wins: 3
+    draws: 0
+    losses: 1
+    points: 9
+    fplPoints: 203
+  - rank: 5
     teamId: 2122818
     team: "Ballon d\u2019Orgu"
     manager: Ilija Milisic
     wins: 3
     draws: 0
-    losses: 0
+    losses: 1
     points: 9
-    fplPoints: 169
-  - rank: 4
-    teamId: 130400
-    team: JFC
-    manager: Filip Jeremic
-    wins: 2
-    draws: 0
-    losses: 1
-    points: 6
-    fplPoints: 209
-  - rank: 5
-    teamId: 101441
-    team: FK Panic
-    manager: Stefan Panic
-    wins: 2
-    draws: 0
-    losses: 1
-    points: 6
-    fplPoints: 201
+    fplPoints: 178
   - rank: 6
     teamId: 2621209
     team: WinninThePoo
     manager: D Lukic
     wins: 2
     draws: 0
-    losses: 1
+    losses: 2
     points: 6
-    fplPoints: 183
+    fplPoints: 190
   - rank: 7
     teamId: 5265020
     team: Rolo FC
     manager: Branko Oluic
     wins: 2
     draws: 0
-    losses: 1
+    losses: 2
     points: 6
-    fplPoints: 173
+    fplPoints: 178
   - rank: 8
     teamId: 75617
     team: P A R T I Z A N
     manager: Bojan Samardzija
     wins: 1
     draws: 0
-    losses: 2
-    points: 3
-    fplPoints: 189
-  - rank: 9
-    teamId: 1116386
-    team: YNWA
-    manager: Uros Nikolic
-    wins: 0
-    draws: 0
     losses: 3
-    points: 0
-    fplPoints: 165
-  - rank: 10
+    points: 3
+    fplPoints: 196
+  - rank: 9
     teamId: null
     team: AVERAGE
     manager: AVERAGE
-    wins: 0
+    wins: 1
     draws: 0
     losses: 3
-    points: 0
-    fplPoints: 160
+    points: 3
+    fplPoints: 172
+  - rank: 10
+    teamId: 1116386
+    team: YNWA
+    manager: Uros Nikolic
+    wins: 1
+    draws: 0
+    losses: 3
+    points: 3
+    fplPoints: 165
   - rank: 11
     teamId: 102814
     team: DeeKay
     manager: Dee Kay
-    wins: 0
+    wins: 1
     draws: 0
     losses: 3
-    points: 0
-    fplPoints: 152
+    points: 3
+    fplPoints: 154
   - rank: 12
     teamId: 2368852
     team: Antifa FC
     manager: Joe Costa
     wins: 0
     draws: 0
-    losses: 3
+    losses: 4
     points: 0
-    fplPoints: 131
+    fplPoints: 146
 q3:
   - rank: 1
     teamId: 130400
@@ -245,6 +245,15 @@ q3:
     points: 0
     fplPoints: 0
   - rank: 4
+    teamId: 3152948
+    team: FK Vikdam
+    manager: Juka Alimanovic
+    wins: 0
+    draws: 0
+    losses: 0
+    points: 0
+    fplPoints: 0
+  - rank: 5
     teamId: 2621209
     team: WinninThePoo
     manager: D Lukic
@@ -253,19 +262,10 @@ q3:
     losses: 0
     points: 0
     fplPoints: 0
-  - rank: 5
+  - rank: 6
     teamId: 5265020
     team: Rolo FC
     manager: Branko Oluic
-    wins: 0
-    draws: 0
-    losses: 0
-    points: 0
-    fplPoints: 0
-  - rank: 6
-    teamId: 3152948
-    team: FK Vikdam
-    manager: Juka Alimanovic
     wins: 0
     draws: 0
     losses: 0
@@ -281,6 +281,15 @@ q3:
     points: 0
     fplPoints: 0
   - rank: 8
+    teamId: null
+    team: AVERAGE
+    manager: AVERAGE
+    wins: 0
+    draws: 0
+    losses: 0
+    points: 0
+    fplPoints: 0
+  - rank: 9
     teamId: 2122818
     team: "Ballon d\u2019Orgu"
     manager: Ilija Milisic
@@ -289,19 +298,10 @@ q3:
     losses: 0
     points: 0
     fplPoints: 0
-  - rank: 9
+  - rank: 10
     teamId: 75617
     team: P A R T I Z A N
     manager: Bojan Samardzija
-    wins: 0
-    draws: 0
-    losses: 0
-    points: 0
-    fplPoints: 0
-  - rank: 10
-    teamId: null
-    team: AVERAGE
-    manager: AVERAGE
     wins: 0
     draws: 0
     losses: 0
@@ -354,6 +354,15 @@ q4:
     points: 0
     fplPoints: 0
   - rank: 4
+    teamId: 3152948
+    team: FK Vikdam
+    manager: Juka Alimanovic
+    wins: 0
+    draws: 0
+    losses: 0
+    points: 0
+    fplPoints: 0
+  - rank: 5
     teamId: 2621209
     team: WinninThePoo
     manager: D Lukic
@@ -362,19 +371,10 @@ q4:
     losses: 0
     points: 0
     fplPoints: 0
-  - rank: 5
+  - rank: 6
     teamId: 5265020
     team: Rolo FC
     manager: Branko Oluic
-    wins: 0
-    draws: 0
-    losses: 0
-    points: 0
-    fplPoints: 0
-  - rank: 6
-    teamId: 3152948
-    team: FK Vikdam
-    manager: Juka Alimanovic
     wins: 0
     draws: 0
     losses: 0
@@ -390,6 +390,15 @@ q4:
     points: 0
     fplPoints: 0
   - rank: 8
+    teamId: null
+    team: AVERAGE
+    manager: AVERAGE
+    wins: 0
+    draws: 0
+    losses: 0
+    points: 0
+    fplPoints: 0
+  - rank: 9
     teamId: 2122818
     team: "Ballon d\u2019Orgu"
     manager: Ilija Milisic
@@ -398,19 +407,10 @@ q4:
     losses: 0
     points: 0
     fplPoints: 0
-  - rank: 9
+  - rank: 10
     teamId: 75617
     team: P A R T I Z A N
     manager: Bojan Samardzija
-    wins: 0
-    draws: 0
-    losses: 0
-    points: 0
-    fplPoints: 0
-  - rank: 10
-    teamId: null
-    team: AVERAGE
-    manager: AVERAGE
     wins: 0
     draws: 0
     losses: 0
