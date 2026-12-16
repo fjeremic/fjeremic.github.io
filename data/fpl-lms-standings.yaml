@@ -28,7 +28,8 @@ h1:
     entry: 5265020
     team: Rolo FC
     manager: Branko Oluic
-  - entry: 3152948
+  - &id005
+    entry: 3152948
     team: FK Vikdam
     manager: Juka Alimanovic
   - entry: 2122818
@@ -81,5 +82,9 @@ h1:
     eliminated:
     - *id004
     remaining: 6
+  - gameweek: 15
+    eliminated:
+    - *id005
+    remaining: 5
   winner: null
 h2: {}
