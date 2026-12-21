@@ -109,15 +109,6 @@ q1:
     fplPoints: 550
 q2:
   - rank: 1
-    teamId: 101441
-    team: FK Panic
-    manager: Stefan Panic
-    wins: 4
-    draws: 0
-    losses: 1
-    points: 12
-    fplPoints: 331
-  - rank: 2
     teamId: 3152948
     team: FK Vikdam
     manager: Juka Alimanovic
@@ -125,7 +116,16 @@ q2:
     draws: 0
     losses: 1
     points: 12
-    fplPoints: 329
+    fplPoints: 367
+  - rank: 2
+    teamId: 101441
+    team: FK Panic
+    manager: Stefan Panic
+    wins: 4
+    draws: 0
+    losses: 1
+    points: 12
+    fplPoints: 364
   - rank: 3
     teamId: 2980818
     team: BMA
@@ -134,7 +134,7 @@ q2:
     draws: 0
     losses: 1
     points: 12
-    fplPoints: 312
+    fplPoints: 340
   - rank: 4
     teamId: 130400
     team: JFC
@@ -143,7 +143,7 @@ q2:
     draws: 0
     losses: 2
     points: 9
-    fplPoints: 341
+    fplPoints: 381
   - rank: 5
     teamId: 5265020
     team: Rolo FC
@@ -152,7 +152,7 @@ q2:
     draws: 0
     losses: 2
     points: 9
-    fplPoints: 336
+    fplPoints: 360
   - rank: 6
     teamId: 2122818
     team: "Ballon d\u2019Orgu"
@@ -161,7 +161,7 @@ q2:
     draws: 0
     losses: 2
     points: 9
-    fplPoints: 274
+    fplPoints: 319
   - rank: 7
     teamId: 2621209
     team: WinninThePoo
@@ -170,7 +170,7 @@ q2:
     draws: 1
     losses: 2
     points: 7
-    fplPoints: 325
+    fplPoints: 355
   - rank: 8
     teamId: 75617
     team: P A R T I Z A N
@@ -179,7 +179,7 @@ q2:
     draws: 0
     losses: 3
     points: 6
-    fplPoints: 315
+    fplPoints: 344
   - rank: 9
     teamId: 1116386
     team: YNWA
@@ -188,7 +188,7 @@ q2:
     draws: 0
     losses: 3
     points: 6
-    fplPoints: 274
+    fplPoints: 299
   - rank: 10
     teamId: null
     team: AVERAGE
@@ -197,7 +197,7 @@ q2:
     draws: 1
     losses: 3
     points: 4
-    fplPoints: 265
+    fplPoints: 289
   - rank: 11
     teamId: 102814
     team: DeeKay
@@ -206,7 +206,7 @@ q2:
     draws: 0
     losses: 4
     points: 3
-    fplPoints: 229
+    fplPoints: 249
   - rank: 12
     teamId: 2368852
     team: Antifa FC
@@ -215,7 +215,7 @@ q2:
     draws: 0
     losses: 5
     points: 0
-    fplPoints: 263
+    fplPoints: 288
 q3:
   - rank: 1
     teamId: 130400
