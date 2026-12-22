@@ -10,7 +10,8 @@ h1:
   - entry: 130400
     team: JFC
     manager: Filip Jeremic
-  - entry: 2980818
+  - &id006
+    entry: 2980818
     team: BMA
     manager: Danijel Avlijas
   - &id004
@@ -86,5 +87,9 @@ h1:
     eliminated:
     - *id005
     remaining: 5
+  - gameweek: 16
+    eliminated:
+    - *id006
+    remaining: 4
   winner: null
 h2: {}
