@@ -4,7 +4,8 @@ h1:
     entry: 8838700
     team: DeeKay
     manager: Dee Kay
-  - entry: 2621209
+  - &id007
+    entry: 2621209
     team: WinninThePoo
     manager: D Lukic
   - entry: 130400
@@ -91,5 +92,9 @@ h1:
     eliminated:
     - *id006
     remaining: 4
+  - gameweek: 17
+    eliminated:
+    - *id007
+    remaining: 3
   winner: null
 h2: {}
