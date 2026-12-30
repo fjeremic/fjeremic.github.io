@@ -116,7 +116,7 @@ q2:
     draws: 0
     losses: 1
     points: 18
-    fplPoints: 458
+    fplPoints: 477
   - rank: 2
     teamId: 101441
     team: FK Panic
@@ -125,7 +125,7 @@ q2:
     draws: 0
     losses: 2
     points: 15
-    fplPoints: 448
+    fplPoints: 466
   - rank: 3
     teamId: 2122818
     team: "Ballon d\u2019Orgu"
@@ -134,7 +134,7 @@ q2:
     draws: 0
     losses: 2
     points: 15
-    fplPoints: 429
+    fplPoints: 443
   - rank: 4
     teamId: 2980818
     team: BMA
@@ -143,7 +143,7 @@ q2:
     draws: 0
     losses: 2
     points: 15
-    fplPoints: 403
+    fplPoints: 410
   - rank: 5
     teamId: 130400
     team: JFC
@@ -152,7 +152,7 @@ q2:
     draws: 0
     losses: 3
     points: 12
-    fplPoints: 446
+    fplPoints: 475
   - rank: 6
     teamId: 5265020
     team: Rolo FC
@@ -161,7 +161,7 @@ q2:
     draws: 1
     losses: 3
     points: 10
-    fplPoints: 441
+    fplPoints: 453
   - rank: 7
     teamId: 75617
     team: P A R T I Z A N
@@ -170,7 +170,7 @@ q2:
     draws: 0
     losses: 4
     points: 9
-    fplPoints: 411
+    fplPoints: 418
   - rank: 8
     teamId: 1116386
     team: YNWA
@@ -179,7 +179,7 @@ q2:
     draws: 0
     losses: 4
     points: 9
-    fplPoints: 360
+    fplPoints: 370
   - rank: 9
     teamId: 2621209
     team: WinninThePoo
@@ -188,7 +188,7 @@ q2:
     draws: 2
     losses: 3
     points: 8
-    fplPoints: 411
+    fplPoints: 422
   - rank: 10
     teamId: 2368852
     team: Antifa FC
@@ -197,7 +197,7 @@ q2:
     draws: 0
     losses: 5
     points: 6
-    fplPoints: 364
+    fplPoints: 368
   - rank: 11
     teamId: null
     team: AVERAGE
@@ -206,7 +206,7 @@ q2:
     draws: 1
     losses: 5
     points: 4
-    fplPoints: 355
+    fplPoints: 370
   - rank: 12
     teamId: 102814
     team: Bottom At Christmas
@@ -215,7 +215,7 @@ q2:
     draws: 0
     losses: 6
     points: 3
-    fplPoints: 290
+    fplPoints: 310
 q3:
   - rank: 1
     teamId: 130400
