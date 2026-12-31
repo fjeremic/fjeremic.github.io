@@ -8,7 +8,8 @@ h1:
     entry: 2621209
     team: WinninThePoo
     manager: D Lukic
-  - entry: 130400
+  - &id008
+    entry: 130400
     team: JFC
     manager: Filip Jeremic
   - &id006
@@ -96,5 +97,9 @@ h1:
     eliminated:
     - *id007
     remaining: 3
+  - gameweek: 18
+    eliminated:
+    - *id008
+    remaining: 2
   winner: null
 h2: {}
